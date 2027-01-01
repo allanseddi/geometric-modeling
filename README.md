@@ -4,8 +4,8 @@
 
 **A cross-platform C++ mesh viewer built around a half-edge data structure.**
 
-[![CI](https://github.com/Zedoww/geometric-modeling/actions/workflows/ci.yml/badge.svg)](https://github.com/Zedoww/geometric-modeling/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/Zedoww/geometric-modeling/actions/workflows/codeql.yml/badge.svg)](https://github.com/Zedoww/geometric-modeling/actions/workflows/codeql.yml)
+[![CI](https://github.com/allanseddi/geometric-modeling/actions/workflows/ci.yml/badge.svg)](https://github.com/allanseddi/geometric-modeling/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/allanseddi/geometric-modeling/actions/workflows/codeql.yml/badge.svg)](https://github.com/allanseddi/geometric-modeling/actions/workflows/codeql.yml)
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C.svg)](https://isocpp.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-22c55e.svg)](LICENSE)
 
@@ -42,7 +42,7 @@ Additional captures are available in [`docs/images`](docs/images).
 ## Architecture
 
 ```text
-TP1/MeshViewerCMake/
+mesh-viewer/
 |-- myMesh.*           Half-edge ownership and geometry algorithms
 |-- myHalfedge.*       Directed-edge topology
 |-- myFace.*           Face adjacency and normal computation
@@ -78,7 +78,7 @@ vcpkg install glew:x64-windows glm:x64-windows freeglut:x64-windows
 Configure, build, and test:
 
 ```bash
-cmake -S TP1/MeshViewerCMake -B build -DCMAKE_BUILD_TYPE=Release
+cmake -S mesh-viewer -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --config Release
 ctest --test-dir build -C Release --output-on-failure
 ```
@@ -86,7 +86,7 @@ ctest --test-dir build -C Release --output-on-failure
 On Windows, also pass the vcpkg toolchain file during configuration:
 
 ```powershell
-cmake -S TP1/MeshViewerCMake -B build `
+cmake -S mesh-viewer -B build `
   -DCMAKE_TOOLCHAIN_FILE="$env:VCPKG_ROOT/scripts/buildsystems/vcpkg.cmake" `
   -DVCPKG_TARGET_TRIPLET=x64-windows
 ```
@@ -98,7 +98,7 @@ To work only on the geometry core and tests without installing graphics
 dependencies, disable the viewer:
 
 ```bash
-cmake -S TP1/MeshViewerCMake -B build -DGEOMETRIC_MODELING_BUILD_VIEWER=OFF
+cmake -S mesh-viewer -B build -DGEOMETRIC_MODELING_BUILD_VIEWER=OFF
 cmake --build build --config Release
 ctest --test-dir build -C Release --output-on-failure
 ```

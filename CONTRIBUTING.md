@@ -10,7 +10,7 @@ Thank you for improving Geometric Modeling.
 4. Run the complete local validation:
 
    ```bash
-   cmake -S TP1/MeshViewerCMake -B build -DCMAKE_BUILD_TYPE=Release
+   cmake -S mesh-viewer -B build -DCMAKE_BUILD_TYPE=Release
    cmake --build build --config Release
    ctest --test-dir build -C Release --output-on-failure
    ```
