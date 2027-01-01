@@ -4,8 +4,8 @@
 
 **A cross-platform C++ mesh viewer built around a half-edge data structure.**
 
-[![CI](https://github.com/Zedoww/geometric-modeling/actions/workflows/ci.yml/badge.svg)](https://github.com/Zedoww/geometric-modeling/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/Zedoww/geometric-modeling/actions/workflows/codeql.yml/badge.svg)](https://github.com/Zedoww/geometric-modeling/actions/workflows/codeql.yml)
+[![CI](https://github.com/allanseddi/geometric-modeling/actions/workflows/ci.yml/badge.svg)](https://github.com/allanseddi/geometric-modeling/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/allanseddi/geometric-modeling/actions/workflows/codeql.yml/badge.svg)](https://github.com/allanseddi/geometric-modeling/actions/workflows/codeql.yml)
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C.svg)](https://isocpp.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-22c55e.svg)](LICENSE)
 
