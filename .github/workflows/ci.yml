@@ -43,13 +43,13 @@ jobs:
 
       - name: Configure Unix
         if: runner.os != 'Windows'
-        run: cmake -S TP1/MeshViewerCMake -B build -DCMAKE_BUILD_TYPE=Release
+        run: cmake -S mesh-viewer -B build -DCMAKE_BUILD_TYPE=Release
 
       - name: Configure Windows
         if: runner.os == 'Windows'
         shell: pwsh
         run: >-
-          cmake -S TP1/MeshViewerCMake -B build
+          cmake -S mesh-viewer -B build
           -DCMAKE_TOOLCHAIN_FILE="$env:VCPKG_INSTALLATION_ROOT/scripts/buildsystems/vcpkg.cmake"
           -DVCPKG_TARGET_TRIPLET=x64-windows
 

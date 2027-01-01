@@ -1,5 +1,5 @@
 # Build artifacts
-TP1/MeshViewerCMake/build/
+mesh-viewer/build/
 build/
 
 # OBJ mesh files (data, not source)
